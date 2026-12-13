@@ -95,6 +95,31 @@ kbd{font:700 12px 'Plus Jakarta Sans';padding:2px 7px;border-radius:5px;backgrou
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.bar i{transition:none}}
 .toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:90;background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;font-weight:600;font-size:14px;max-width:calc(100% - 32px)}
 [hidden]{display:none!important}
+@media(max-width:600px){
+  .w{padding:0 20px}
+  header.top .w{height:64px;gap:10px}
+  .logo{gap:8px}.logo img{height:38px}.logo b{font-size:22px}.logo small{font-size:10px;margin-top:3px}
+  .ac{gap:8px}
+  .btn,.skip{white-space:nowrap}
+  .btn.sm{padding:9px 16px;font-size:14px}
+  #su{display:none}
+  .hero{padding:32px 0 48px}
+  .hero .w{gap:36px}
+  .hero h1{font-size:clamp(38px,11vw,52px);margin:12px 0 16px}
+  .lead{font-size:16.5px;margin-bottom:24px}
+  .cta{flex-direction:column;gap:10px}.cta .btn{width:100%}
+  .facts{gap:10px 18px;margin-top:22px;font-size:13.5px}
+  .pv{padding:0 12px 12px 0}
+  section{padding:48px 0}
+  .band{padding:28px 22px}
+  .card{margin:18px auto 48px;padding:0 14px}.card .in{padding:24px 20px}
+  .app{padding:20px 16px 130px}
+  .pg{gap:10px}
+}
+@media(max-width:380px){
+  .logo b{font-size:19px}.logo img{height:34px}
+  .chip{display:none}
+}
 </style>
 </head>
 <body>
