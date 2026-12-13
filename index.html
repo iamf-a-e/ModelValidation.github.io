@@ -155,7 +155,7 @@ function pair(i){var r=CASES[i].r;return i%2?[r[1],r[0]]:r}
 function A(){return S.ans[S.i]||(S.ans[S.i]={})}
 function left(a){var n=0;CR.forEach(function(c){if(!a[c[0]])n++});if(!a.hA)n++;if(!a.hB)n++;return n}
 function cur(a){for(var k=0;k<CR.length;k++)if(!a[CR[k][0]])return CR[k][0];return ''}
-var LOGO='<a class="logo" href="#" aria-label="Dawa Health home"><img src="logo.png" alt="Dawa Health" style="height:40px;width:auto;display:block"></a>';
+var LOGO='<a class="logo" href="#" aria-label="Dawa Health home"><img src="logo.png" alt="Dawa Health" style="height:80px;width:auto;display:block"></a>';
 function nav(r){var n=$('#nav');
  if(S.user&&(r==='validator'||r==='evaluate'||r==='done')){n.innerHTML=LOGO+'<div class="ac">'+(S.vid?'<span class="chip">Validator '+S.vid+'</span>':'')+'<span class="nm">'+esc(S.user.name)+'</span><button class="btn ol sm" id="so">Sign out</button></div>';$('#so').onclick=function(){sb.auth.signOut().then(function(){S={user:null,vid:null,i:0,ans:[],mode:'in'};save();location.hash=''})}}
  else n.innerHTML=LOGO+'<nav class="nl"><a href="#how">How to validate</a><a href="#rubric">The rubric</a></nav><div class="ac"><a class="btn gr sm" href="#auth" id="si">Sign in</a><a class="btn sm" href="#auth" id="su">Start validating</a></div>';
