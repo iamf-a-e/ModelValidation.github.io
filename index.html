@@ -272,6 +272,12 @@ sb.auth.onAuthStateChange(function(ev,ses){setTimeout(function(){
  if(ev==='SIGNED_OUT'||(ev==='INITIAL_SESSION'&&!ses)){S.user=null;S.vid=null;save();route();return}
  if(ses&&(ev==='INITIAL_SESSION'||ev==='SIGNED_IN')){if(ev==='SIGNED_IN'&&S.user&&S.user.uid===ses.user.id)return;
   setUser(ses.user);hydrate().then(route,route)}},0)});
+@media(max-width:860px){
+  .rr{grid-template-columns:32px 1fr;gap:4px 14px;padding:16px 18px;align-items:start}
+  .rr .ck{grid-column:1;grid-row:1 / span 2;align-self:start;width:28px;height:28px}
+  .rr b{grid-column:2;grid-row:1;font-size:16px;line-height:1.3}
+  .rr>span:last-child{grid-column:2;grid-row:2;font-size:14px;line-height:1.5}
+}
 </script>
 </body>
 </html>
